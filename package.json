@@ -32,8 +32,8 @@
 	},
 	"dependencies": {
 		"png-to-ico": "3.0.2",
-		"sharp": "0.35.5",
-		"yargs": "18.2.0"
+		"sharp": "0.35.6",
+		"yargs": "18.2.1"
 	},
 	"devDependencies": {
 		"tape": "5.11.0"
